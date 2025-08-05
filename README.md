@@ -87,9 +87,10 @@ pip install -r requirements.txt
 ---
 
 ## 🚦 Run the Agent System
-
+Because the project uses relative imports, you must run it from the root as a module:
 ```bash
-python main.py
+# From root directory (where multi_agent/ folder is)
+python -m multi_agent.main
 ```
 
 You’ll be greeted with:
@@ -115,6 +116,10 @@ This project uses the **Google Agent Development Kit (ADK)** and requires API cr
 #### 🛡️ Step 2: Configure the `.env` File
 
 Create a `.env` file in the root of the project:
+```bash
+GOOGLE_API_KEY=your_gemini_api_key
+
+```
 
 ## 🧠 Architecture Overview
 
