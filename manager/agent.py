@@ -19,8 +19,8 @@ def classify_query(query: str):
         return "code"
     elif is_info:
         return "info"
-    else:
-        return "ambiguous"
+    elif not is_code and not is_info:
+         return "ambiguous"
 code_assistant_manager_agent = Agent(
     name="code_assistant_manager",
     model="gemini-1.5-flash",  # Upgrade to gemini-2.0-pro if needed
